@@ -1,0 +1,21 @@
+{
+  "badWords": [
+    "đồ ngu", "ngu", "ngu dốt", "ngu xuẩn",
+    "đần độn", "khùng", "điên", "đồ khùng", "đồ điên",
+    "đồ chó", "đồ súc vật", "đồ khốn", "đồ khốn nạn", "đồ chết tiệt",
+    "đồ đáng ghét", "đồ vô giáo dục", "đồ vô học",
+    "giết", "giết chết", "đánh chết", "hủy diệt", "tiêu diệt",
+    "trả thù","chat sex","sex", "trừng phạt",
+    "đánh","đánh nhau", "đánh chết", "đánh vỡ mặt", "đánh gãy chân",
+    "đánh nát", "đập nát", "18+"
+  ],
+  "spamPatterns": [
+    "click vào link",
+    "nhận tiền miễn phí",
+    "giảm giá",
+    "khuyến mãi",
+    "đăng ký ngay",
+    "liên hệ ngay"
+  ]
+}
+
